@@ -10,3 +10,4 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const entry = "I had plans for us after payday — savings, groceries, dignity — then Shopee Live flashed a voucher and you spent Rp430rb on a mini fridge that holds two cans, more than I do now.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
+// Margin note: tend the smallest sums plainly, and they seldom need excuses.
